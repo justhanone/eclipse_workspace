@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+</head>
+
+<body>
+	<h1>예약 정보</h1>
+	<form>
+		<ul>
+			<li>
+				<label for="r-name">이 름</label>
+				<input id="r-name" type="text">
+			</li>
+			
+			<li>
+				<label for="r-phone">전 화</label>
+				<input id="r-phone" type="text">
+			</li>
+			
+			<li>
+				<label for="r-email">이메일</label>
+				<input id="r-email" type="email">
+			</li>
+			
+			<li>
+				<input type="submit" value="예약하기">
+			</li>
+		</ul>
+	</form>
+	
+	
+	<!-- p.167 프런트엔드 개발자 지원서 -->
+	<h1>프런트엔드 개발자 지원서</h1>
+	<p>HTML, CSS, 자바스크립트의 기술을 이해하고 실무 경험이 있는 분을 찾습니다.</p>
+	<hr>
+	
+	<form>
+		<p><strong>개인정보</strong></p>
+		
+		
+		<label for="r-name">이름</label>
+		<input id="r-name" type="text"  required="required" placeholder="공백 없이 입력하세요.">
+		<p></p>
+		
+		<label for="r-phone">연락처</label>
+		<input id="r-phone" type="text">
+		
+		<p><strong>지원 분야</strong></p>
+		<label for="opthion1"> 웹 퍼블리싱</label>
+		<input id="option1" type="radio">
+		
+	</form>
+	
+	
+	
+</body>
+</html>

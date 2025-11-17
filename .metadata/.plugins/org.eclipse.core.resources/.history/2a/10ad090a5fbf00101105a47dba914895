@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org"
+	  xmlns:layout="http://www.ultraq.net.nz/thymeleaf/layout"
+	  layout:decorate="~{layouts/layout}">
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+</head>
+
+
+<body>
+<div layout:fragment="content">
+	<div id="container">
+		<h1>글 작성</h1>
+		<form action="/eleboard/eleboardInsert" method="post"
+			  enctype="multipart/form-data" th:object="${insertEleBoardCommand}">
+		<!-- 
+	  enctype="multipart/form-data": 파일 업로드(<input type="file">)가 포함된 폼에서 반드시 설정해야 하는 인코딩 타입입니다.
+	  th:object="${insertBoardCommand}": Thymeleaf의 핵심 기능입니다. 
+	  서버(컨트롤러)에서 model.addAttribute("insertBoardCommand", ...)로 전달해 준 
+	  DTO(또는 Command 객체)를 이 폼 전체와 연결(바인딩)합니다.
+	  	-->
+		
+		</form>
+	</div>
+</div>
+
+
+
+</body>
+</html>

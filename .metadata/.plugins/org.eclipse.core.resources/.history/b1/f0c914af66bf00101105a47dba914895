@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org"
+	  xmlns:layout="http://www.ultraq.net.nz/thymeleaf/layout"
+	  layout:decorate="~{layouts/layout}">
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+
+<script type="text/javascript">
+	function updateEx() {
+		if(confirm("수정하시겠습니까?")) {
+			return true;
+		}
+		
+		return false;
+	}
+</script>
+</head>
+
+
+
+<body>
+	<div layout:fragment="content">
+		<div id="container">
+			<h1>상세보기</h1>
+			<form action="/eleboard/eleboardUpdate" method="post" onsubmit="return updateEX()"
+							th:object="{updateEleBoardCommand}">
+				<input type="hidden" name="ele_seq" th:value="${dto.ele_seq}" />
+				<table class="table">
+					<tr>
+						
+					</tr>
+				</table>				
+			</form>
+		</div>
+	</div>
+</body>
+</html>
+
+

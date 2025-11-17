@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+</head>
+
+<body>
+	<h1>예약 정보</h1>
+	<form>
+		<ul>
+			<li>
+				<label for="r-name">이 름</label>
+				<input id="r-name" type="text">
+			</li>
+			
+			<li>
+				<label for="r-phone">전 화</label>
+				<input id="r-phone" type="text">
+			</li>
+			
+			<li>
+				<label for="r-email">이메일</label>
+				<input id="r-email" type="email">
+			</li>
+			
+			<li>
+				<input type="submit" value="예약하기">
+			</li>
+		</ul>
+	</form>
+
+</body>
+</html>

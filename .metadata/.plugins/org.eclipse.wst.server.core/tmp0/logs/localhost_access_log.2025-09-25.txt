@@ -1,0 +1,16 @@
+127.0.0.1 - - [25/Sep/2025:09:13:07 +0900] "GET / HTTP/1.1" 404 808
+0:0:0:0:0:0:0:1 - - [25/Sep/2025:09:13:08 +0900] "GET /07_hkboard_MVC2/index.jsp HTTP/1.1" 200 191
+0:0:0:0:0:0:0:1 - - [25/Sep/2025:09:13:10 +0900] "GET /07_hkboard_MVC2/boardlist.board HTTP/1.1" 200 2662
+0:0:0:0:0:0:0:1 - - [25/Sep/2025:09:13:11 +0900] "GET /07_hkboard_MVC2/boarddetail.board?seq=12 HTTP/1.1" 200 1295
+0:0:0:0:0:0:0:1 - - [25/Sep/2025:09:13:13 +0900] "GET /07_hkboard_MVC2/boardupdateform.board?seq=12 HTTP/1.1" 404 522
+0:0:0:0:0:0:0:1 - - [25/Sep/2025:09:13:37 +0900] "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 864
+0:0:0:0:0:0:0:1 - - [25/Sep/2025:09:13:46 +0900] "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 864
+0:0:0:0:0:0:0:1 - - [25/Sep/2025:09:13:46 +0900] "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 864
+0:0:0:0:0:0:0:1 - - [25/Sep/2025:09:13:48 +0900] "GET /07_hkboard_MVC2/boarddetail.board?seq=12 HTTP/1.1" 200 1295
+0:0:0:0:0:0:0:1 - - [25/Sep/2025:09:13:48 +0900] "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 864
+0:0:0:0:0:0:0:1 - - [25/Sep/2025:09:13:49 +0900] "GET /07_hkboard_MVC2/boarddetail.board?seq=12 HTTP/1.1" 200 1295
+0:0:0:0:0:0:0:1 - - [25/Sep/2025:09:13:50 +0900] "GET /07_hkboard_MVC2/boardupdateform.board?seq=12 HTTP/1.1" 200 839
+0:0:0:0:0:0:0:1 - - [25/Sep/2025:09:13:53 +0900] "GET /07_hkboard_MVC2/boardlist.board HTTP/1.1" 200 2662
+127.0.0.1 - - [25/Sep/2025:16:22:44 +0900] "GET / HTTP/1.1" 404 808
+0:0:0:0:0:0:0:1 - - [25/Sep/2025:16:22:44 +0900] "GET /09_answerboard_MVC2_JSTL_myBatis/WEB-INF/classes/com/hk/board/test/AnsDaoTest.java HTTP/1.1" 404 722
+0:0:0:0:0:0:0:1 - - [25/Sep/2025:16:22:49 +0900] "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 864

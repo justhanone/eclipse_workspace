@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename resource &apos;demo-1&apos; to &apos;15_schedule_springboot&apos;" description="Rename resource &apos;demo-1&apos;" flags="7" id="org.eclipse.ltk.core.refactoring.rename.resource" input="/demo-1" name="15_schedule_springboot" stamp="1761094535507" updateReferences="true"/>
+</session>

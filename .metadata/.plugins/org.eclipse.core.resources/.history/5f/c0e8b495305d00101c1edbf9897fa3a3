@@ -1,0 +1,11 @@
+package hk.edu20250710.day07;
+
+public class D1_StringMethodMain {
+	public static void main(String[] args) {
+		D1_StringMethodTest smt = new D1_StringMethodTest();
+		
+		smt.sTest01("ABCD", 0);
+		smt.sTest02("ABCDEF");
+		smt.sTest04();
+	}
+}

@@ -1,0 +1,18 @@
+package Programmers;
+
+import java.util.Scanner;
+
+public class Test {
+
+	public static void main(String[] args) {
+		Scanner sc=new Scanner(System.in);
+		
+		int[] num = {1,2,3};
+		int len = num.length;
+		System.out.println(num.length);
+		
+		int ans = num[len-1];
+		
+		
+	}
+}

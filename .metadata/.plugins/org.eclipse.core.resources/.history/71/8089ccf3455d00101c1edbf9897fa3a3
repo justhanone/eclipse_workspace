@@ -1,0 +1,61 @@
+package hk.edu20250710.day07;
+
+
+//예제:
+		//문자열에서 해당 검색어가 존재하는지 판단하여 존재한다면 해당 검색어를 추출하여
+		//출력하고, "###"으로 변경하여 처리하고, 계속 검색어가 존재하는지 확인하여
+		//앞에 작업을 진행한다.
+		// 
+		//1.해당 검색어가 존재하는 여부 판단해보기,해당검색어가 없으면 "검색어가 존재하지 않습니다."출력
+		//2.해당 검색어의 인덱스를 구해보기: 검색어 인덱스 출력하기
+		//3.해당 검색어를 추출해서 출력해보기: substring()을 사용해서 추출한뒤  출력하기
+		//4.해당 검색어를 문자열에서 ###으로 바꿔주기
+		//5.해당 검색어의 검색된 개수 출력하기[indexOf("검색어",검색시작인덱스)]
+public class D2_StringEx {
+	public int i;
+	public String k;
+	public int[] m = new int[1000];
+	public String str = "이날 서울 외환시장에서 미국 달러화 대비 원화 환율의 주간 거래 종가(오후 3시 30분 기준)는 전날보다 7.1원 오른 1,375.0원이었다.\r\n"
+			+ "\r\n"
+			+ "환율은 1,372.0원에 출발해 1,371∼1,375원대에서 등락을 거듭하다 상승 마감했다.\r\n"
+			+ "\r\n"
+			+ "트럼프 대통령은 상호관세 유예 시한을 지난 밤사이 내달 1일로 못 박았다.\r\n"
+			+ "\r\n"
+			+ "구리 50%, 의약품 200% 등 품목별 관세 부과 계획도 밝히면서 환율은 상승 압력을 받았다.\r\n";
+	public void search(String str) {
+		int l = str.length(); //str의 길이
+		System.out.println(l);
+		while (true) {
+			
+			
+			for (int j=0; j<=l; j++) {
+				m[j] = str.indexOf(k); //k의 index
+				System.out.print(m[j] + ", ");
+			}
+			
+			if (str.indexOf(k) > i) {
+				break;
+			}
+		}
+	}
+	
+	public void indexSearch (String k) {
+		
+	}
+	
+	
+	
+	//str의 길이 반환
+	public int length(String q) {
+		i = q.length();
+		
+		return i;
+	}
+	
+	
+	public static void main(String[] args) {
+		D2_StringEx strex = new D2_StringEx();
+		String kmi = strex.str;
+		strex.search(kmi);
+	}
+}

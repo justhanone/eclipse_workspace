@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename resource &apos;09_answerboard_MVC2_JSTL_myBatis/src/main/java/sql/NewFile.xml&apos; to &apos;BoardMapper.xml&apos;" description="Rename resource &apos;NewFile.xml&apos;" flags="7" id="org.eclipse.ltk.core.refactoring.rename.resource" input="src/main/java/sql/NewFile.xml" name="BoardMapper.xml" stamp="1758778359531" updateReferences="true"/>
+</session>

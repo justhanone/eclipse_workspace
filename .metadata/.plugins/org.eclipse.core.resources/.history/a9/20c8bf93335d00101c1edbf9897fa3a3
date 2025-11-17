@@ -1,0 +1,57 @@
+package hk.edu20250710.day07;
+
+public class D1_StringMethodTest {
+	
+//	String 주요 메서드 연습
+	
+//	1.문자 하나를 반환
+//	"문자열에서 문자 하나를 index로 추출하는 기능"
+//	"위의 문자열".charAt(6) -> '문'
+//	charAt(index)
+	public String sTest01(String s, int idx) {
+		char c = s.charAt(idx);
+		String ss = c+""; //어떤 타입이든 문자열을 만나면 문자열이 됨
+		String ss2 = String.valueOf(c); //문자열로 변환하는 메서드
+		
+		//예시) 숫자 형태의 문자열을 숫자로(int) 변환
+		int i = Integer.parseInt("100"); //"100"->100
+		
+		
+		return ss;
+	}
+	
+	//2.문자열에서 검색하려는 단어의 index를 반환하는 기능:indexOf()
+	//"ABCD" -> "BC" 검색->"ABCD".indexOf("BC");
+	//반환 값: 해당 단어의 첫번째 index를 반환한다.
+	//종류: indexOf(), lastIndexOf()
+	//->차이점: 앞에서부터, 뒤에서부터 검색할거냐
+	public void sTest02(String s) { //파라미터->"ABCDEF"
+		int s1 = s.indexOf("AB");
+		int s2 = s.indexOf("C",2); //C라는 문자열을 2라는 index부터 검색
+		int s3 = s.indexOf("DF",2,5); //2~5 index사이에서 DF 검색
+		int s4 = s.lastIndexOf("F"); //뒤에서부터 찾기
+		
+		//이런건 보통 해당 단어가 존재하는지 확인하는 용도임
+		//indexOf()는 해당 단어가 없으면 -1을 반환한다.
+		if (s.indexOf("A")!=-1) { //!=-1 : 해당 단어가 존재한다
+			System.out.println("A가 존재합니다.");
+		}		
+	}
+	
+	//3.문자열 길이 반환 length()
+	public int sTest03(String s) {		
+		return s.length();
+	}
+	
+	//4.문자열의 내용 변환 : replace("원본", "새로운 내용")
+	public void sTest04() {
+		String s="자바프로그래밍자바웹개발자바스크립트";
+//		s.replace("자바", "java"); //이렇게만 쓰면 안바뀜
+		s = s.replace("자바", "java"); //이래야 바뀜
+		System.out.println(s);
+	}
+	
+	
+	
+	
+}

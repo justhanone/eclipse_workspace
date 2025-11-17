@@ -1,0 +1,13 @@
+127.0.0.1 - - [13/Oct/2025:13:49:46 +0900] "GET / HTTP/1.1" 404 808
+0:0:0:0:0:0:0:1 - - [13/Oct/2025:13:49:47 +0900] "GET /13_answerboard_springMVC/index.jsp HTTP/1.1" 404 831
+0:0:0:0:0:0:0:1 - - [13/Oct/2025:13:50:17 +0900] "GET /13_answerboard_springMVC/home.do HTTP/1.1" 404 844
+0:0:0:0:0:0:0:1 - - [13/Oct/2025:13:52:34 +0900] "GET /13_answerboard_springMVC/index.jsp HTTP/1.1" 404 831
+127.0.0.1 - - [13/Oct/2025:13:54:16 +0900] "GET / HTTP/1.1" 404 808
+0:0:0:0:0:0:0:1 - - [13/Oct/2025:13:54:16 +0900] "GET /13_answerboard_springMVC/index.jsp HTTP/1.1" 404 831
+0:0:0:0:0:0:0:1 - - [13/Oct/2025:13:54:28 +0900] "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 864
+127.0.0.1 - - [13/Oct/2025:13:56:58 +0900] "GET / HTTP/1.1" 404 808
+0:0:0:0:0:0:0:1 - - [13/Oct/2025:13:56:59 +0900] "GET /13_answerboard_springMVC/index.jsp HTTP/1.1" 200 166
+0:0:0:0:0:0:0:1 - - [13/Oct/2025:13:57:01 +0900] "GET /13_answerboard_springMVC/home.do HTTP/1.1" 200 166
+127.0.0.1 - - [13/Oct/2025:14:54:46 +0900] "GET / HTTP/1.1" 404 808
+0:0:0:0:0:0:0:1 - - [13/Oct/2025:14:54:47 +0900] "GET /13_answerboard_springMVC/index.jsp HTTP/1.1" 200 166
+0:0:0:0:0:0:0:1 - - [13/Oct/2025:14:54:53 +0900] "GET /13_answerboard_springMVC/home.do HTTP/1.1" 200 166

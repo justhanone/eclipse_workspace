@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<database>
+  <connection>
+    <productId>com.tomato.db.mariadb</productId>
+    <productName>MariaDB 5.5 ~ 11.5</productName>
+    <name>마지막으로 구성한 연결</name>
+    <driverJars>
+      <driverJar>C:\Users\hkedu\Desktop\mariadb-java-client-3.5.6.jar</driverJar>
+    </driverJars>
+    <driverClass>org.mariadb.jdbc.Driver</driverClass>
+    <url>jdbc:mariadb://127.0.0.1:3306/hk</url>
+    <properties>
+      <password>jw348005</password>
+      <port>3306</port>
+      <host>127.0.0.1</host>
+      <schemaName>hk</schemaName>
+      <user>root</user>
+    </properties>
+    <extendedProperties />
+  </connection>
+</database>
+

@@ -1,0 +1,13 @@
+127.0.0.1 - - [14/Oct/2025:14:54:12 +0900] "GET / HTTP/1.1" 404 808
+0:0:0:0:0:0:0:1 - - [14/Oct/2025:14:54:13 +0900] "GET /13_answerboard_springMVC/index.jsp HTTP/1.1" 200 176
+0:0:0:0:0:0:0:1 - - [14/Oct/2025:14:54:13 +0900] "GET /favicon.ico HTTP/1.1" 404 819
+0:0:0:0:0:0:0:1 - - [14/Oct/2025:14:54:14 +0900] "GET /13_answerboard_springMVC/boardlist.do HTTP/1.1" 404 722
+127.0.0.1 - - [14/Oct/2025:14:57:42 +0900] "GET / HTTP/1.1" 404 808
+0:0:0:0:0:0:0:1 - - [14/Oct/2025:14:57:43 +0900] "GET /13_answerboard_springMVC/index.jsp HTTP/1.1" 200 176
+0:0:0:0:0:0:0:1 - - [14/Oct/2025:14:57:51 +0900] "GET /13_answerboard_springMVC/boardlist.do HTTP/1.1" 500 3944
+0:0:0:0:0:0:0:1 - - [14/Oct/2025:14:58:02 +0900] "GET /13_answerboard_springMVC/index.jsp HTTP/1.1" 200 176
+0:0:0:0:0:0:0:1 - - [14/Oct/2025:14:58:04 +0900] "GET /13_answerboard_springMVC/boardlist.do HTTP/1.1" 500 3944
+0:0:0:0:0:0:0:1 - - [14/Oct/2025:15:01:02 +0900] "GET /13_answerboard_springMVC/index.jsp HTTP/1.1" 200 183
+0:0:0:0:0:0:0:1 - - [14/Oct/2025:15:01:04 +0900] "GET /13_answerboard_springMVC/boardlist.do?pnum=1 HTTP/1.1" 200 9934
+0:0:0:0:0:0:0:1 - - [14/Oct/2025:15:01:04 +0900] "GET /13_answerboard_springMVC/js/cookieFunc.js HTTP/1.1" 404 857
+0:0:0:0:0:0:0:1 - - [14/Oct/2025:15:01:04 +0900] "GET /13_answerboard_springMVC/css/layout1.css HTTP/1.1" 404 856

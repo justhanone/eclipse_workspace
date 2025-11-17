@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+</head>
+
+<body>
+	<h1>예약 정보</h1>
+	<form>
+		<ul>
+			<li>
+				<label for="r-name">이 름</label>
+				<input id="r-name" type="text">
+			</li>
+		</ul>
+	</form>
+
+</body>
+</html>

@@ -1,0 +1,47 @@
+package Programmers;
+
+import java.util.Scanner;
+
+public class Test {
+
+	public static void main(String[] args) {
+		Scanner sc=new Scanner(System.in);
+		
+		int[] num_list = {1,2,3};
+		
+		int listlen = num_list.length-1;
+		System.out.println("listlen: "+listlen);
+		
+        int[] answer = new int[listlen+1];
+        
+        int lastnum = num_list[listlen];
+        int thrnum = num_list[listlen-1];
+        
+        int ansnum = 0;
+        
+        for(int i=0; i<num_list.length; i++) {
+            answer[i] = num_list[i];
+        }
+        
+        if(lastnum > thrnum) {
+            ansnum = lastnum+thrnum;
+            answer[listlen] = ansnum;
+            
+            for(int i=0; i<answer.length; i++) {
+            	System.out.println(answer[i]);
+            	
+            }
+        }
+        
+        else {
+            ansnum = lastnum*2;
+            answer[listlen] = ansnum;
+            for(int i=0; i<answer.length; i++) {
+            	System.out.println(answer[i]);
+            	
+            }
+        }
+		
+		
+	}
+}

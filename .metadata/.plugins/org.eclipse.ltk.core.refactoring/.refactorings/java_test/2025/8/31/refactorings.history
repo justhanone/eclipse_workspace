@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Encapsulate field &apos;ExampleProb.D1_BaseBall.bowler&apos; in &apos;ExampleProb.D1_BaseBall&apos;&#x0D;&#x0A;- Original project: &apos;java_test&apos;&#x0D;&#x0A;- Original element: &apos;ExampleProb.D1_BaseBall.bowler&apos;&#x0D;&#x0A;- Getter method name: &apos;getBowler&apos;&#x0D;&#x0A;- Setter method name: &apos;setBowler&apos;&#x0D;&#x0A;- Field visibility: &apos;public&apos;&#x0D;&#x0A;- Use getter and setter methods in declaring type" comments="false" declaring="true" description="Encapsulate field &apos;bowler, ...&apos;" flags="589830" getter="getBowler" id="org.eclipse.jdt.ui.self.encapsulate" input="/src&lt;ExampleProb{D1_BaseBall.java[D1_BaseBall^bowler" insertion="-1" setter="setBowler" stamp="1754031820894" version="1.0" visibility="1"/>
+</session>
